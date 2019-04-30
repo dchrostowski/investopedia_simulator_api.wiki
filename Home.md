@@ -42,6 +42,7 @@ if trade.validated:
     print(trade_info)
     trade.execute()
 ```
+See [StockTrade](https://github.com/dchrostowski/investopedia_simulator_api/wiki/StockTrade)
 ### Get option chain lookup
 ```
 lookup = client.get_option_chain('MSFT')
