@@ -19,8 +19,7 @@ python exmaple.py
 ```
 from investopedia_api import InvestopediaApi
 
-ui4_cookie = '12341234abcdabcd...'
-client = InvestopediaApi(ui4_cookie)
+client = InvestopediaApi({"username": "you@example.org", "password": "yourpassword"})
 portfolio = client.portfolio
 print("account value: %s" % portfolio.account_value)
 print("cash: %s" % portfolio.cash)
