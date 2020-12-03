@@ -1,13 +1,22 @@
 # Quickstart
-1. Create an investopedia account if you don't already have one
-2. Copy/rename credentials_example.json to credentials.json (credentials.json should be in .gitignore so you don't inadvertently share your login with the world)
+
+## Account Setup
+1. Create an Investopedia account if you don't already have one and join a simulator game
+2. Copy/rename `credentials_example.json` to `credentials.json` (`credentials.json` should be listed in `.gitignore` so you don't inadvertently share your password with the world )
 3. Edit credentials.json and replace the example username and password with your personal one.
 
-### Setup environment
+## Dependencies
 
-This may differ depending on your system.  
-
+### Ubuntu/Debian
+This may be helpful in solving pip installation issues:
 ```
+sudo apt-get install python3 python3-lxml virtualenv python3-dev
+sudo apt-get build-dep python3-lxml
+```
+### Windows / Mac
+Get everything in `requirements.txt` installed.  If you run into trouble, [Google](https://google.com) is your friend.
+
+### Setup environment and run project
 git clone https://github.com/dchrostowski/investopedia_simulator_api.git
 cd investopedia_simulator_api
 pip install virtualenv
