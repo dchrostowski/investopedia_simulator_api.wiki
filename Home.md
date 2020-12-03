@@ -1,9 +1,12 @@
 # Quickstart
-1. Login to your Investopedia account.
-2. Ensure you are enrolled in a simulator game.
-3. Get the value of the UI4 cookie.
+1. Create an investopedia account if you don't already have one
+2. Copy/rename credentials_example.json to credentials.json (credentials.json should be in .gitignore so you don't inadvertently share your login with the world)
+3. Edit credentials.json and replace the example username and password with your personal one.
 
 ### Setup environment
+
+This may differ depending on your system.  
+
 ```
 git clone https://github.com/dchrostowski/investopedia_simulator_api.git
 cd investopedia_simulator_api
