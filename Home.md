@@ -17,6 +17,7 @@ sudo apt-get build-dep python3-lxml
 Get everything in `requirements.txt` installed.  If you run into trouble, [Google](https://google.com) is your friend.
 
 ### Setup environment and run project
+```
 git clone https://github.com/dchrostowski/investopedia_simulator_api.git
 cd investopedia_simulator_api
 pip install virtualenv
